@@ -1,0 +1,10 @@
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Ayrton Senna', '111.444.777-35', 1843.00, '1960-03-21', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Neymar da Silva Santos Júnior', '159.486.753-05', 18000.00, '1992-02-05', 1);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Lewis Carl Davidson Hamilton', '357.852.159-01', 19500.00, '1985-01-07', 0);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Leônidas da Silva', '357.951.456-02', 5800.90, '1993-09-06', 3);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Edson Arantes do Nascimento', '123.789.456-09', 9800.00, '1990-10-23', 7);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Lionel Andrés Messi', '789.123.456-00', 20000.00, '1987-06-24', 3);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Senor Abravanel', '123.456.789-09', 15000.00, '1930-12-12', 6);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Raul Santos Seixas', '741.963.852-00', 8700.00, '1995-06-28', 1);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('José de Alencar', '789.951.123-06', 7400.00, '1979-05-01', 5);
+INSERT INTO tb_client(name, cpf, income, birth_date, children) VALUES ('Manuel Bandeira', '159.357.753-03', 7300.00, '1986-04-19', 0);
